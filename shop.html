@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Paw &amp; Parcel</title>
+    <meta name="description" content="Browse food, toys, beds, treats, grooming and gear for dogs and cats. Filter by aisle and pet, sort by price or rating." />
+    <meta name="theme-color" content="#2f4634" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%232f4634'/%3E%3Cg fill='%23f3eee4' transform='translate(3.6 3.4) scale(.7)'%3E%3Ccircle cx='7' cy='8' r='2.1'/%3E%3Ccircle cx='12' cy='6' r='2.1'/%3E%3Ccircle cx='17' cy='8' r='2.1'/%3E%3Cpath d='M12 13.2c-3 0-6.2 1.7-6.2 4.1 0 1.9 2.1 3.7 6.2 3.7s6.2-1.8 6.2-3.7c0-2.4-3.2-4.1-6.2-4.1z'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="7" cy="8" r="2.1" />
+              <circle cx="12" cy="6" r="2.1" />
+              <circle cx="17" cy="8" r="2.1" />
+              <circle cx="9.2" cy="12.2" r="1.7" />
+              <path d="M12 13.2c-3 0-6.2 1.7-6.2 4.1 0 1.9 2.1 3.7 6.2 3.7s6.2-1.8 6.2-3.7c0-2.4-3.2-4.1-6.2-4.1z" />
+            </svg>
+          </span>
+          Paw &amp; Parcel
+        </a>
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="shop.html" class="is-active" aria-current="page">Shop</a>
+          <a href="about.html">About</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Visit</a>
+        </nav>
+        <div class="header-actions">
+          <a class="icon-btn" href="cart.html" aria-label="Open cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16l-1.6 9.2a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.7L4 6Z" />
+              <path d="M8 6 9.2 3.4A1.5 1.5 0 0 1 10.5 2.5h3" />
+            </svg>
+            <span class="cart-count" data-cart-count>0</span>
+          </a>
+          <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M3 5h12M3 9h12M3 13h12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="page-hero page-hero-split">
+        <div>
+          <p class="eyebrow motion-reveal">The shelf</p>
+          <h1 data-split>Shop the <span class="hero-accent">whole</span> store.</h1>
+          <p class="lede motion-reveal">
+            Every item here passed the sniff test. Filter by aisle, search by name, or sort by what
+            matters today.
+          </p>
+        </div>
+        <div class="page-hero-visual">
+          <img class="motion-float" src="image/pets.png" alt="Three dogs mid-leap chasing a ball and a rope toy" />
+          <span class="hero-deco motion-float-alt" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="7" cy="8" r="2.1" /><circle cx="12" cy="6" r="2.1" /><circle cx="17" cy="8" r="2.1" />
+              <circle cx="9.2" cy="12.2" r="1.7" />
+              <path d="M12 13.2c-3 0-6.2 1.7-6.2 4.1 0 1.9 2.1 3.7 6.2 3.7s6.2-1.8 6.2-3.7c0-2.4-3.2-4.1-6.2-4.1z" />
+            </svg>
+          </span>
+        </div>
+      </section>
+
+      <div class="shop-strip motion-stagger">
+        <div>
+          <i class="hgi-stroke hgi-delivery-truck-01" aria-hidden="true"></i>
+          <span><strong>Free delivery over KSh 5,000</strong>Same-day within Nairobi</span>
+        </div>
+        <div>
+          <i class="hgi-stroke hgi-store-01" aria-hidden="true"></i>
+          <span><strong>Pick up in Westlands</strong>Usually ready in 2 hours</span>
+        </div>
+        <div>
+          <i class="hgi-stroke hgi-shield-01" aria-hidden="true"></i>
+          <span><strong>14-day swaps</strong>Not a fit? Bring it back</span>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="Filter products">
+        <div class="chips" data-category-chips></div>
+        <label class="visually-hidden" for="shop-search">Search products</label>
+        <input id="shop-search" class="search" type="search" data-search placeholder="Search kibble, beds, wands…" />
+        <select class="sort" data-sort aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="rating">Top rated</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name</option>
+        </select>
+        <select class="sort" data-pet aria-label="Filter by pet">
+          <option value="all">All pets</option>
+          <option value="dog">Dogs</option>
+          <option value="cat">Cats</option>
+        </select>
+      </div>
+
+      <section class="shop-results" aria-label="Products">
+        <p class="muted" data-result-count aria-live="polite"></p>
+        <div class="product-grid motion-stagger" data-product-grid></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <h3>Paw &amp; Parcel</h3>
+          <p>Westlands, Nairobi<br />Open Tuesday to Sunday. Closed Mondays, when the weather is too good.</p>
+          <div class="footer-social">
+            <span class="footer-social-icon" aria-label="WhatsApp">
+              <i class="hgi-stroke hgi-whatsapp" aria-hidden="true"></i>
+            </span>
+            <span class="footer-social-icon" aria-label="Instagram">
+              <i class="hgi-stroke hgi-instagram" aria-hidden="true"></i>
+            </span>
+            <span class="footer-social-icon" aria-label="TikTok">
+              <i class="hgi-stroke hgi-tiktok" aria-hidden="true"></i>
+            </span>
+          </div>
+        </div>
+        <div>
+          <h3>Shop</h3>
+          <p><a href="shop.html">All goods</a></p>
+          <p><a href="shop.html?pet=dog">For dogs</a></p>
+          <p><a href="shop.html?pet=cat">For cats</a></p>
+        </div>
+        <div>
+          <h3>Help</h3>
+          <p><a href="about.html">About</a></p>
+          <p><a href="faq.html">FAQ</a></p>
+          <p><a href="contact.html">Visit &amp; contact</a></p>
+        </div>
+        <div>
+          <h3>Note</h3>
+          <p>This is a demo storefront. No real payments are processed.</p>
+        </div>
+      </div>
+      <div class="wrap legal">© 2026 Paw &amp; Parcel. All rights reserved.</div>
+    </footer>
+
+    <div class="modal" data-modal hidden></div>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/motion.js"></script>
+  </body>
+</html>

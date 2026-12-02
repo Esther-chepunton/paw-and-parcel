@@ -1,0 +1,5 @@
+.claude/
+.vscode/
+.vercel/
+.DS_Store
+Thumbs.db
