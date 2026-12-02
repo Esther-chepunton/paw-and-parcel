@@ -2,7 +2,7 @@
 
 A storefront for a fictional neighbourhood pet shop in Westlands, Nairobi. Built with plain HTML, CSS and JavaScript, with no framework and no build step, to show front-end craft: layout, motion and accessibility.
 
-**Live site:** _link added after deploy_
+**Live site:** https://paw-and-parcel.vercel.app
 
 ## Pages
 
